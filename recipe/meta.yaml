@@ -1,5 +1,5 @@
 {% set name = "sorcha" %}
-{% set version = "1.2.0" %}
+{% set version = "1.2.1" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 source:
   url: https://github.com/dirac-institute/sorcha/archive/v{{ version }}.tar.gz
   # curl -L https://github.com/dirac-institute/sorcha/archive/v0.9.0.tar.gz | openssl sha256
-  sha256: 17ed9d61c1844047ed0d88d013ff8d5945d91fda83c95c261c3b5efb83f85c82
+  sha256: 0050aa7d2e2688bca0642aad746f6af4d988069c7b13bae734b02e12a6567f57
 #  path: /Users/mjuric/projects/github.com/mjuric/sorcha
 
 build:
